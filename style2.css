@@ -1,0 +1,21 @@
+#map-wrapper {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100%; /* Tetap seukuran tinggi layar browser */
+     
+}
+
+#zoom-container {
+    position: relative;
+    width: 100%;          /* Mengikuti lebar layar (Responsive) */
+    height: auto;         /* Tinggi mengikuti proporsi peta */
+    transform-origin: 0 0;
+    display: block;       /* Hapus flex-center agar koordinat 0,0 konsisten */
+}
+
+#indonesia-map {
+    width: 100%;          /* SVG akan selalu selebar container */
+    height: auto;
+    display: block;
+}
