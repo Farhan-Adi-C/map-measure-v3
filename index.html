@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
 </head>
+
 <body>
-    
+
     <div id="map-wrapper">
         <div id="zoom-container">
-                   <svg id="indonesia-map" xmlns="http://www.w3.org/2000/svg" baseprofile="tiny" fill="#6f9c76" height="368"
+            <svg id="indonesia-map" xmlns="http://www.w3.org/2000/svg" baseprofile="tiny" fill="#6f9c76" height="368"
                 stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5" version="1.2"
                 viewbox="0 0 1000 368" width="1000">
                 <g id="features">
@@ -233,10 +235,34 @@
         </div>
     </div>
 
-  
+
+    <div id="find-route-panel"
+        style="position:fixed;top:20px;left:20px;z-index:8000;background:white;border-radius:16px;padding:20px;width:300px;font-family:sans-serif;box-shadow:0 4px 24px rgba(0,0,0,0.18);max-height:calc(100vh - 40px);overflow-y:auto;">
+        <h2 style="margin:0 0 16px 0;font-size:20px;font-weight:800;">Find Route</h2>
+        <div style="position:relative;margin-bottom:10px;">
+
+            <input id="route-from" type="text" placeholder="From..." autocomplete="off"
+                style="width:100%;padding:10px 10px 10px 34px;border:1.5px solid #ddd;border-radius:10px;font-size:14px;box-sizing:border-box;outline:none;" />
+        </div>
+        <div style="position:relative;margin-bottom:14px;">
+
+            <input id="route-to" type="text" placeholder="To..." autocomplete="off"
+                style="width:100%;padding:10px 10px 10px 34px;border:1.5px solid #ddd;border-radius:10px;font-size:14px;box-sizing:border-box;outline:none;" />
+        </div>
+        <button id="route-search" disabled
+            style="width:100%;padding:11px;border:none;border-radius:10px;background:#a855f7;color:white;font-weight:700;font-size:15px;cursor:not-allowed;opacity:0.5;transition:opacity 0.2s;">Search</button>
+        <div style="display:flex;align-items:center;gap:8px;margin:14px 0 10px 0;font-size:13px;color:#888;">
+            <span>Sort By</span>
+            <button id="sort-fastest"
+                style="background:none;border:none;cursor:pointer;font-size:13px;font-weight:700;color:#a855f7;text-decoration:underline;">Fastest</button>
+            <button id="sort-cheapest"
+                style="background:none;border:none;cursor:pointer;font-size:13px;font-weight:600;color:#888;">Cheapest</button>
+        </div>
+        <div id="route-results"></div>
+    </div>
 
 
-
-    <script src="script.js"></script>
+    <script src="script2.js"></script>
 </body>
+
 </html>
